@@ -1,0 +1,7 @@
+{
+    "version":  "0.1.0",
+    "url_descarga":  "https://github.com/alanflores90/antivirus/releases/download/v0.1.0/RegioMateAntivirus_Instalador_v0.1.0.exe",
+    "sha256":  "9D311E59AF7D4DDD52232A5669C1836F88F0D55D52A80AE7B4C26BC30046B5F8",
+    "changelog":  "Primera versión pública: protección en tiempo real con ETW, suspensión de ransomware e instalador para familia y PyME.",
+    "fecha":  "2026-11-30"
+}
